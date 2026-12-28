@@ -10,7 +10,7 @@
   "portfolioUrl": "../index.html",
   "youtubeUrl": "https://www.youtube.com/@khanskrafts",
   "contactEmail": "salehahmedkhan1998@gmail.com",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-28",
   "images": [
     "homepage-images/carousel/001-shahidminar.jpeg",
     "homepage-images/carousel/002-kalhonaho.jpg",
@@ -18,7 +18,7 @@
     "homepage-images/carousel/004-ashpawcat.jpg",
     "homepage-images/carousel/005-palki.jpeg"
   ],
-  "durationSeconds": 10,
+  "durationSeconds": 30,
   "projects": [
     {
       "slug": "blender",
