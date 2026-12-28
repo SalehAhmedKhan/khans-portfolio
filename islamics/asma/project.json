@@ -1,0 +1,18 @@
+{
+  "id": "585cfc25a7a1429f93d355e9780b989e",
+  "kind": "project",
+  "title": "Al-Asma Ul Husna",
+  "description": "A guided space to learn, reflect on, and internalize the Beautiful Names — with meaning, context, and daily remembrance.",
+  "image": "asma/images/allah.jpg",
+  "children": [
+    {
+      "id": "18203bdb5ee6475fa8ddb1bdc08bf076",
+      "kind": "category",
+      "title": "eeee",
+      "description": "eedwdw",
+      "image": "",
+      "children": []
+    }
+  ],
+  "slug": "asma"
+}

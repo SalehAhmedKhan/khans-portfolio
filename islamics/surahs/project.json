@@ -1,0 +1,9 @@
+{
+  "id": "a57dc8543062406da6c1d1949a2b4fed",
+  "kind": "project",
+  "title": "Chapters of the Holy Quran",
+  "description": "A primer on the names of each surah of the Holy Quran.",
+  "image": "surahs/images/arabic.png",
+  "children": [],
+  "slug": "surahs"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "d6802732b2f54d3ba369837b6eb61a6c",
+  "kind": "project",
+  "title": "The Bookshelf",
+  "description": "A growing archive of the Qur'an, Hadith collections, Tafsir, Sirah, classical and contemporary Islamic books.",
+  "image": "bookshelf/images/bookshelf.png",
+  "children": [
+    {
+      "id": "63281677ae44455580de8e50ade027a7",
+      "kind": "entry",
+      "title": "quran",
+      "description": "THE QURAN",
+      "reference": "",
+      "classification": "literature",
+      "image": "",
+      "view": "book",
+      "content": {
+        "author": "",
+        "year": "",
+        "language": "",
+        "edition": "",
+        "link": ""
+      }
+    }
+  ],
+  "slug": "bookshelf"
+}
