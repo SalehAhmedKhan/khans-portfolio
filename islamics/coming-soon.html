@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still in the Works · The House of Wisdom</title>
+<link rel="icon" id="favicon" href="homepage-images/islamk2.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Lateef:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:24px;background:
+radial-gradient(ellipse at 20% 10%,#123b29,transparent 57%),
+radial-gradient(ellipse at 90% 90%,#102f25,transparent 58%),#04130c;
+color:#d1fae5;font-family:'Aref Ruqaa',Georgia,serif}
+main{width:min(100%,660px);padding:30px 30px 38px;border:1px solid #50745a;border-radius:20px;background:#0d281df5;text-align:center;box-shadow:0 24px 65px #0008}
+img{display:block;width:100%;height:auto;max-height:350px;object-fit:cover;border-radius:12px;border:1px solid #41634e}
+img[hidden]{display:none}
+.arabic{font-family:'Lateef',serif;font-size:2.35rem;line-height:1.1;color:#a7f3d0;margin:20px 0 6px}
+h1{font-size:clamp(1.7rem,4.5vw,2.5rem);margin:0 0 10px;color:#d1fae5}
+p{font-size:1.08rem;line-height:1.65;color:#e0ebdd;margin:12px 0 22px}
+nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+a{display:inline-block;border:1px solid #668b72;border-radius:999px;padding:9px 20px;color:#c8f3d8;background:#0a1b13;text-decoration:none}
+a:hover,a:focus-visible{background:#1d4531;outline-color:#a7f3d0}
+@media(max-width:480px){main{padding:20px 16px 28px}body{padding:16px}nav{gap:8px}a{font-size:.95rem}}
+</style>
+</head>
+<body>
+<main>
+<img id="archive-image" src="homepage-images/carousel/houseofwisdom3.png" alt="The House of Wisdom library" onerror="this.hidden=true">
+<div class="arabic" lang="ar" dir="rtl">بيت الحكمة</div>
+<h1>Still in the Works!</h1>
+<p>This entry hasn't made its way to YouTube yet. Check back later for the video.</p>
+<nav aria-label="Navigation">
+<a id="back" href="house_of_wisdom.html">Back to the House of Wisdom</a>
+<a href="https://www.youtube.com/@khanskrafts" target="_blank" rel="noopener noreferrer">Visit Khan's Krafts on YouTube</a>
+</nav>
+</main>
+<script>
+const q=new URLSearchParams(location.search);
+const project=q.get("project"),entry=q.get("entry");
+if(project&&/^[a-z0-9]+(?:[-_][a-z0-9]+)*$/.test(project)){
+  const back=document.getElementById("back");
+  back.href=project+"/"+project+".html"+(entry?"#"+encodeURIComponent(entry):"");
+  back.textContent=entry?"Back to entry":"Back to chamber";
+}
+// Use the current House of Wisdom banner and favicon, not a separate image library.
+const asset=p=>p.split("/").map(encodeURIComponent).join("/");
+fetch("homepage.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Homepage unavailable");return r.json()}).then(h=>{
+  if(h.banner){const img=document.getElementById("archive-image");img.onload=()=>{img.hidden=false};img.src=asset(h.banner);if(img.complete&&img.naturalWidth)img.hidden=false}
+  if(h.favicon)document.getElementById("favicon").href=asset(h.favicon);
+}).catch(()=>{});
+</script>
+</body>
+</html>
