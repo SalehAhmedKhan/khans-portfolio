@@ -260,7 +260,7 @@
     }
 
     .intro-panel{
-      width: min(760px, calc(100% - 2rem));
+      width: min(860px, calc(100% - 2rem));
       text-align: center;
       padding: clamp(1.3rem, 3vw, 2.1rem);
       background: transparent;
@@ -305,7 +305,13 @@
       color: #f3f4e8;
     }
 
+    .intro-panel .contact-line{ max-width: none; }
+    @media (min-width: 901px){
+      .intro-panel .contact-line{ white-space: nowrap; }
+    }
+
     .intro-link{
+      white-space: nowrap;
       color: #a7f3d0;
       text-decoration: none;
       border-bottom: 1px solid rgba(167,243,208,0.75);
@@ -416,7 +422,7 @@
 
     .cards-grid{
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.05rem;
       width: 100%;
       margin: 0 auto;
@@ -616,6 +622,7 @@
     }
 
     @media (max-width: 900px){
+      .cards-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .archive-banners{ opacity: 0.86; }
       .archive-banner{ width: 68px; height: 132px; min-height: 0; padding: 1.1rem 0.45rem 1.7rem; }
       .banner-cluster{ gap: 0.45rem; }
@@ -711,7 +718,7 @@
           <div class="eyebrow" id="siteSubtitle" lang="ar" dir="rtl">بيت الحكمة</div>
           <h1 id="siteTitle">The House of Wisdom</h1>
           <p id="introText">Loading the House of Wisdom…</p>
-          <p>
+          <p class="contact-line">
             If you want to contribute, suggest a correction, or share resources — <a class="intro-link" id="contactLink" href="#">contact me!</a>
           </p>
           <p style="margin-top:0.9rem;font-size:0.92rem;color:#a7f3d0;">
