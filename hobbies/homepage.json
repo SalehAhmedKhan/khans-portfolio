@@ -1,0 +1,92 @@
+{
+  "title": "Khan's Krafts",
+  "tagline": "Lightweight projects, playful experiments, and creative detours.",
+  "intro": [
+    "This is the part of my universe where things don’t have to be formal\n          or perfectly optimized. It’s where I tinker with small builds, sketches, visuals, and\n          experiments that I simply enjoyed making.",
+    "Browse through animations, art, handmade pieces, and other\n          small worlds that exist here purely for fun."
+  ],
+  "favicon": "homepage-images/krafts.png",
+  "banner": "homepage-images/log_khan_2.png",
+  "portfolioUrl": "../index.html",
+  "youtubeUrl": "https://www.youtube.com/@khanskrafts",
+  "contactEmail": "salehahmedkhan1998@gmail.com",
+  "last_updated": "2026-12-25",
+  "images": [
+    "homepage-images/carousel/001-shahidminar.jpeg",
+    "homepage-images/carousel/002-kalhonaho.jpg",
+    "homepage-images/carousel/003-natmonument.jpeg",
+    "homepage-images/carousel/004-ashpawcat.jpg",
+    "homepage-images/carousel/005-palki.jpeg"
+  ],
+  "durationSeconds": 10,
+  "projects": [
+    {
+      "slug": "blender",
+      "title": "Blender Creations",
+      "cover": "blender/images/blender-img.jpg",
+      "intro": [
+        "Click any creation to view details."
+      ],
+      "href": "blender/blender.html"
+    },
+    {
+      "slug": "aiart",
+      "title": "Fantasia Retold",
+      "cover": "aiart/images/Dragons.jpg",
+      "intro": [
+        "A collection of personal interpretations, imaginative extensions, and creative tributes to fictional worlds that have captured my imagination. From reimagined maps and untold lore to fresh perspectives on familiar characters and settings, this is where admiration meets imagination.",
+        "These creations are not attempts to rewrite the original worlds, but to explore their possibilities through my own creative lens."
+      ],
+      "href": "aiart/aiart.html"
+    },
+    {
+      "slug": "games",
+      "title": "Games",
+      "cover": "games/images/game-nms.jpg",
+      "intro": [
+        "Click any project to view details."
+      ],
+      "href": "games/games.html"
+    },
+    {
+      "slug": "handicrafts",
+      "title": "Handicrafts",
+      "cover": "handicrafts/images/shahidminar.jpeg",
+      "intro": [
+        "Making handicrafts has been a part of my life since childhood, growing from simple curiosity into a creative habit I keep returning to. Each piece is shaped by a moment of inspiration and carries its own small, unique twist. I’m always trying to improve my krafts, learning through every build and detail. If you have an idea, feel free to share it — I might just bring it to life and send you a personalized piece when time allows.",
+        "Click any handcrafted piece to view details."
+      ],
+      "href": "handicrafts/handicrafts.html"
+    },
+    {
+      "slug": "furry",
+      "title": "Furry Friends",
+      "cover": "furry/images/pets2.jpg",
+      "intro": [
+        "A showcase of furry souls I hold close to my heart. As a lifelong cat lover, these entries are inspired by real animal photographs and reimagined with a touch of fantasy and personality.",
+        "Click a photo to know more about the majestic creatures."
+      ],
+      "href": "furry/furry.html"
+    },
+    {
+      "slug": "arshinagar",
+      "title": "Project Arshinagar",
+      "cover": "arshinagar/images/arshi.jpg",
+      "intro": [
+        "You’ve arrived at Arshinagar—not quite a place, not quite a destination, but a quiet crossing between memory and imagination. What gathers here moves gently, carrying songs born of soil and devotion, boats carved by tide and hand, and traces of a world shaped by habit, faith, and listening. Some things are shown plainly; others are left unfinished on purpose, like stories meant to be completed by those who linger.",
+        "If something here feels familiar, or stirs a question you can’t quite name, I’d love to hear from you. Arshinagar grows through exchange, and conversations often reveal paths I haven’t walked yet. Feel free to reach out—let’s talk, and see where the river takes us next."
+      ],
+      "href": "arshinagar/arshinagar.html"
+    },
+    {
+      "slug": "khan-s-imaginarium",
+      "title": "Khan's Imaginarium",
+      "cover": "khan-s-imaginarium/images/kalhonaho.jpg",
+      "intro": [
+        "A universe slowly taking shape through sketches, maps, mythical creatures, forgotten civilizations, and stories yet to be told. This is my personal worldbuilding endeavor, where geography, cultures, technology, and lore intertwine to breathe life into entirely imagined worlds.",
+        "An ever-evolving collection of ideas, experiments, and creations, each forming a small piece of something far greater."
+      ],
+      "href": "khan-s-imaginarium/khan-s-imaginarium.html"
+    }
+  ]
+}
