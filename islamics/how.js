@@ -35,7 +35,7 @@ function renderProject(p,h){
  currentProjectSlug=p.slug;entryGroups=new Map();
  document.title=p.title+" · "+h.title;addIcon(h);app.replaceChildren();
  const header=el("header",undefined,"project-header"),intro=el("div",undefined,"project-intro");
- const bc=el("nav",undefined,"breadcrumb");bc.append(link("‹ House of Wisdom","../house_of_wisdom.html","button"));if(safeURL(h.portfolioUrl))bc.append(link("Portfolio",safeURL(h.portfolioUrl),"button"));
+ const bc=el("nav",undefined,"breadcrumb");bc.append(link("Back to House of Wisdom","../house_of_wisdom.html","button"));
  intro.append(bc,el("h1",p.title));if(p.description)intro.append(el("p",p.description));header.append(intro);
  if(p.image){const art=el("div",undefined,"project-art");art.append(image(p.image,""));header.append(art)}else header.classList.add("no-cover");
  app.append(header);
