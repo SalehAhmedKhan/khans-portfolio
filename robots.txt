@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salehahmedkhan.github.io/sitemap.xml
