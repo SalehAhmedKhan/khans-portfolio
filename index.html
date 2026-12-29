@@ -708,6 +708,29 @@
     gap: 0.35rem;
 }
 
+
+/* Compact news previews and an expanded article overlay. */
+.feed-post{display:flex;align-items:flex-start;gap:.75rem;padding:.85rem 0}
+.feed-preview-copy{min-width:0;flex:1}
+.feed-post h4{margin:.22rem 0;font-size:1.05rem;line-height:1.3}
+.feed-post p.feed-preview-description{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;white-space:normal;overflow-wrap:anywhere;margin:.35rem 0;line-height:1.4;color:#cbd5e1}
+.feed-post img.feed-thumbnail{flex:0 0 auto;width:76px;height:76px;object-fit:cover;max-height:none;border-radius:8px;border:1px solid rgba(148,163,184,.35);margin:.2rem 0}
+.feed-read-more{display:inline-block;background:none;border:0;padding:.15rem 0;margin-top:.05rem;color:#93c5fd;font:inherit;font-size:.9rem;font-weight:600;text-align:left;cursor:pointer}
+.feed-read-more:hover{text-decoration:underline;color:#bfdbfe}
+.feed-read-more:focus-visible,.news-dialog button:focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
+.news-dialog{box-sizing:border-box;position:fixed;width:min(760px,calc(100% - 2rem));max-width:none;max-height:calc(100vh - 2.5rem);max-height:calc(100dvh - 2.5rem);padding:0;border:1px solid rgba(148,163,184,.55);border-radius:18px;background:#111c2e;color:#e5e7eb;overflow:auto;overscroll-behavior:contain;box-shadow:0 26px 80px rgba(0,0,0,.58);scrollbar-width:thin;scrollbar-color:#315372 transparent}
+.news-dialog::backdrop{background:rgba(3,8,18,.76);backdrop-filter:blur(5px)}
+.news-dialog-inner{padding:1.35rem 1.6rem 1.5rem}
+.news-dialog-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1rem}
+.news-dialog-heading>div{min-width:0;flex:1}
+.news-dialog-heading h2{font-size:1.65rem;line-height:1.25;margin:.25rem 0 0;overflow-wrap:anywhere}
+.news-dialog-close{flex:0 0 auto;cursor:pointer;font:inherit}
+.news-dialog-content .news-full-image{display:block;width:100%;max-height:420px;object-fit:contain;background:rgba(0,0,0,.18);border-radius:10px;margin:0 auto 1rem}
+.news-dialog-content p{white-space:pre-wrap;overflow-wrap:anywhere;color:#dbe4f2;font-size:1.04rem;line-height:1.6;margin:.8rem 0}
+.news-dialog-content .btn-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+html.news-modal-open,html.news-modal-open body{overflow:hidden}
+@media(max-width:600px){.news-dialog-inner{padding:1rem}.news-dialog-heading h2{font-size:1.35rem}.feed-post img.feed-thumbnail{width:65px;height:65px}}
+
 </style>
 </head>
 
@@ -831,6 +854,16 @@
     </main>
 
 </div>
+
+<dialog class="news-dialog" id="news-dialog" aria-labelledby="news-dialog-title">
+    <div class="news-dialog-inner">
+        <div class="news-dialog-heading">
+            <div><time class="feed-date" id="news-dialog-date"></time><h2 id="news-dialog-title"></h2></div>
+            <button type="button" class="btn btn-muted news-dialog-close" id="news-dialog-close" autofocus>Close</button>
+        </div>
+        <div class="news-dialog-content" id="news-dialog-content"></div>
+    </div>
+</dialog>
 
 <script>
     document.getElementById("year").textContent = new Date().getFullYear();
@@ -1474,7 +1507,10 @@
                 if(!row || !Array.isArray(data[key])) continue;
                 row.replaceChildren();
                 data[key].forEach((item,i)=>{
-                    const url=safeLink(item.url); if(!url)return;
+                    // Older portfolio generators may still emit the retired per-material hub path.
+                    const isResearchHub=key==="research" && (/^(?:enter |visit )?research hub$/i.test(String(item.label||"").trim()) ||
+                        /(?:^|\/)research\/(?:bga2o3\/)?hub-(?:page|bga2o3)\.html(?:[?#].*)?$/i.test(String(item.url||"")));
+                    const url=safeLink(isResearchHub?"research/hub-page.html":item.url); if(!url)return;
                     const a=document.createElement("a"); a.className="btn"+(i===1?(key==="interests"?" btn-faith":" btn-muted"):"");
                     a.href=url; a.textContent=item.label; if(new URL(url).origin!==location.origin){a.target="_blank";a.rel="noopener";} row.append(a);
                 });
@@ -1487,28 +1523,50 @@
             const data=await res.json(); const items=(data.entries||[]).filter(x=>x.enabled!==false).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
             if(!items.length)return;
             const summary=document.getElementById("latest-items"), full=document.getElementById("feed-items"), panel=document.getElementById("activity-feed"), strip=document.getElementById("latest-strip"), toggle=strip.querySelector("button"), container=document.querySelector(".container");
-            function setOpen(open,target){
+            const dialog=document.getElementById("news-dialog");
+            const modalDate=document.getElementById("news-dialog-date"), modalTitle=document.getElementById("news-dialog-title"), modalBody=document.getElementById("news-dialog-content");
+            const closeDialog=document.getElementById("news-dialog-close");
+            let previousFocus=null;
+            function setOpen(open){
                 panel.hidden=!open;container.classList.toggle("feed-open",open);
                 toggle.textContent=open?"Hide News":"View All News";toggle.setAttribute("aria-expanded",String(open));
-                full.querySelectorAll(".highlight").forEach(x=>x.classList.remove("highlight"));
-                if(open && target){target.classList.add("highlight");target.scrollIntoView({block:"nearest",behavior:"smooth"});}
-                else if(open && matchMedia("(max-width:1050px)").matches) panel.scrollIntoView({block:"start",behavior:"smooth"});
+                if(open && matchMedia("(max-width:1050px)").matches) panel.scrollIntoView({block:"start",behavior:"smooth"});
             }
             toggle.onclick=()=>setOpen(panel.hidden);document.getElementById("close-feed").onclick=()=>{setOpen(false);toggle.focus();};
             const fmt=d=>{const x=new Date(d+"T12:00:00");return isNaN(x)?d:x.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});};
-            items.forEach((item,i)=>{
-                const post=document.createElement("article");post.className="feed-post";post.id="activity-"+i;
-                const date=document.createElement("time");date.className="feed-date";date.dateTime=item.date;date.textContent=fmt(item.date);post.append(date);
-                const title=document.createElement("h4");title.textContent=item.title;post.append(title);
-                if(item.show_image && /^assets\/[^/]+$/.test(item.image||"")){const img=document.createElement("img");img.src="portfolio/"+item.image;img.alt=item.title;img.loading="lazy";post.append(img);}
-                if(item.description){const desc=document.createElement("p");desc.textContent=item.description;post.append(desc);}
+            function makeImage(item,className){
+                if(!item.show_image || !/^assets\/[^/]+$/.test(item.image||""))return null;
+                const img=document.createElement("img");img.className=className;img.src="portfolio/"+item.image;img.alt=item.title||"News image";img.loading="lazy";
+                img.addEventListener("error",()=>img.remove(),{once:true});return img;
+            }
+            function openArticle(item,trigger){
+                previousFocus=trigger||document.activeElement;
+                modalDate.dateTime=item.date||"";modalDate.textContent=fmt(item.date||"");
+                modalTitle.textContent=item.title||"News update";modalBody.replaceChildren();
+                const img=makeImage(item,"news-full-image");if(img)modalBody.append(img);
+                if(item.description){const desc=document.createElement("p");desc.textContent=item.description;modalBody.append(desc);}
                 const links=document.createElement("div");links.className="btn-row";
                 for(const [key,label] of [["linkedin","LinkedIn"],["youtube","YouTube"],["facebook","Facebook"]]){
                     const url=safeLink(item[key]);if(!item["show_"+key]||!url)continue;
                     const a=document.createElement("a");a.href=url;a.className="btn btn-muted";a.textContent=label;a.target="_blank";a.rel="noopener";links.append(a);
                 }
-                if(links.childElementCount)post.append(links);full.append(post);
-                if(i<2){const b=document.createElement("button");b.className="latest-item";b.type="button";const d=date.cloneNode(true);const t=document.createElement("span");t.textContent=item.title;b.append(d,t);b.onclick=()=>setOpen(true,post);summary.append(b);}
+                if(links.childElementCount)modalBody.append(links);
+                document.documentElement.classList.add("news-modal-open");
+                if(!dialog.open)dialog.showModal();
+                dialog.scrollTop=0;closeDialog.focus();
+            }
+            closeDialog.onclick=()=>dialog.close();
+            dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
+            dialog.addEventListener("close",()=>{document.documentElement.classList.remove("news-modal-open");if(previousFocus&&previousFocus.isConnected)previousFocus.focus();previousFocus=null;});
+            items.forEach((item,i)=>{
+                const post=document.createElement("article");post.className="feed-post";post.id="activity-"+i;
+                const copy=document.createElement("div");copy.className="feed-preview-copy";
+                const date=document.createElement("time");date.className="feed-date";date.dateTime=item.date;date.textContent=fmt(item.date);copy.append(date);
+                const title=document.createElement("h4");title.textContent=item.title||"News update";copy.append(title);
+                if(item.description){const desc=document.createElement("p");desc.className="feed-preview-description";desc.textContent=item.description;copy.append(desc);}
+                const more=document.createElement("button");more.type="button";more.className="feed-read-more";more.textContent="Read more";more.setAttribute("aria-label","Read more: "+(item.title||"News update"));more.onclick=()=>openArticle(item,more);copy.append(more);
+                post.append(copy);const img=makeImage(item,"feed-thumbnail");if(img)post.append(img);full.append(post);
+                if(i<2){const b=document.createElement("button");b.className="latest-item";b.type="button";const d=date.cloneNode(true);const t=document.createElement("span");t.textContent=item.title;b.append(d,t);b.onclick=()=>openArticle(item,b);summary.append(b);}
             });
             strip.hidden=false;
         } catch(e){console.warn(e);}
