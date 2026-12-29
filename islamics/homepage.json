@@ -1,0 +1,129 @@
+{
+  "title": "The House of Wisdom",
+  "subtitle": "بيت الحكمة",
+  "description": "This is my ongoing personal project to archive Islamic information, knowledge, history, language, and heritage in one calm, organized space. I am building it as a living collection that can grow over time through notes, timelines, reflections, and carefully structured resources.",
+  "contactEmail": "salehahmedkhan1998@gmail.com",
+  "last_updated": "2026-12-28",
+  "portfolioUrl": "https://salehahmedkhan.github.io",
+  "banner": "homepage-images/carousel/houseofwisdom3.png",
+  "favicon": "homepage-images/islamk2.png",
+  "tallies": [
+    {
+      "label": "Literature",
+      "count": 1
+    },
+    {
+      "label": "Personalities",
+      "count": 0
+    },
+    {
+      "label": "Cartography",
+      "count": 1
+    },
+    {
+      "label": "Language & Duas",
+      "count": 0
+    },
+    {
+      "label": "Aqeedah",
+      "count": 0
+    },
+    {
+      "label": "History & Heritage",
+      "count": 0
+    }
+  ],
+  "projects": [
+    {
+      "title": "Al-Asma Ul Husna",
+      "image": "asma/images/allah.jpg",
+      "description": "A guided space to learn, reflect on, and internalize the Beautiful Names — with meaning, context, and daily remembrance.",
+      "slug": "asma",
+      "href": "asma/asma.html"
+    },
+    {
+      "title": "Chapters of the Holy Quran",
+      "image": "surahs/images/arabic.png",
+      "description": "A primer on the names of each surah of the Holy Quran.",
+      "slug": "surahs",
+      "href": "surahs/surahs.html"
+    },
+    {
+      "title": "Months of the Hijri Calendar",
+      "image": "months/images/moon.png",
+      "description": "The reflection of the months and their significance that make up the lunar calendar.",
+      "slug": "months",
+      "href": "months/months.html"
+    },
+    {
+      "title": "Essential Arabic",
+      "image": "arabic/images/dua2.png",
+      "description": "A gentle, practical primer: key words in Salah, common Qur’anic terms, and everyday phrases every Muslim benefits from knowing.",
+      "slug": "arabic",
+      "href": "arabic/arabic.html"
+    },
+    {
+      "title": "Names of the Prophets",
+      "image": "prophets/images/journey.png",
+      "description": "A calm, reflective collection of prophetic stories — focusing on lessons, patience, and timeless guidance for everyday life.",
+      "slug": "prophets",
+      "href": "prophets/prophets.html"
+    },
+    {
+      "title": "The Foundations of Faith",
+      "image": "dhikr/images/dhikr and dua.png",
+      "description": "Morning and evening remembrances, short du’as, and a simple routine to keep the heart anchored throughout the day.",
+      "slug": "dhikr",
+      "href": "dhikr/dhikr.html"
+    },
+    {
+      "title": "Lessons of Luqman",
+      "image": "luqman/images/luqman101.jpg",
+      "description": "Reflections on the wisdom of Luqman in Surah Luqman.",
+      "slug": "luqman",
+      "href": "luqman/luqman.html"
+    },
+    {
+      "title": "The Bookshelf",
+      "image": "bookshelf/images/bookshelf.png",
+      "description": "A growing archive of the Qur'an, Hadith collections, Tafsir, Sirah, classical and contemporary Islamic books.",
+      "slug": "bookshelf",
+      "href": "bookshelf/bookshelf.html"
+    },
+    {
+      "title": "Lives of the Prophets",
+      "image": "lives-of-the-prophets/images/lives-of-the-prophets.png",
+      "description": "The journeys of the prophets from Adam to Muhammad, together with the righteous individuals who shaped the story of revelation before the completion of Islam.",
+      "slug": "lives-of-the-prophets",
+      "href": "lives-of-the-prophets/lives-of-the-prophets.html"
+    },
+    {
+      "title": "Legacies of the Ummah",
+      "image": "legacies-of-the-ummah/images/legacies-of-the-ummah.png",
+      "description": "The stories of the Companions, scholars, rulers, commanders, travelers, and reformers whose lives carried Islam across generations.",
+      "slug": "legacies-of-the-ummah",
+      "href": "legacies-of-the-ummah/legacies-of-the-ummah.html"
+    },
+    {
+      "title": "The Garden of Remembrance",
+      "image": "garden-of-remembrance/images/garden-of-remembrance.png",
+      "description": "A continually expanding collection of duas, adhkar, daily supplications, and prophetic invocations for reflection, worship, and spiritual grounding.",
+      "slug": "garden-of-remembrance",
+      "href": "garden-of-remembrance/garden-of-remembrance.html"
+    },
+    {
+      "title": "Exploring Aqeedah",
+      "image": "foundations-of-faith/images/foundations-of-faith.png",
+      "description": "A detailed exploration of Aqeedah, including Allah's oneness, the angels, the jinn, revelation, the Last Day, Paradise, Hell, and divine decree.",
+      "slug": "foundations-of-faith",
+      "href": "foundations-of-faith/foundations-of-faith.html"
+    },
+    {
+      "title": "Lands of Islam",
+      "image": "lands-of-islam/images/lands-of-islam.png",
+      "description": "A map-themed journey through the regions, cities, civilizations, and routes that shaped Islamic history, from the Hejaz and Al-Andalus to the Maghreb and beyond.",
+      "slug": "lands-of-islam",
+      "href": "lands-of-islam/lands-of-islam.html"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "a1520e82ac644f2da3ea9ee4a01a906b",
+  "kind": "project",
+  "title": "Lessons of Luqman",
+  "description": "Reflections on the wisdom of Luqman in Surah Luqman.",
+  "image": "luqman/images/luqman101.jpg",
+  "children": [
+    {
+      "id": "4adc6bef413c40a69014de65f4a5dd45",
+      "kind": "entry",
+      "title": "Luqman the Wise",
+      "description": "Indeed, We blessed Luqmân with wisdom, ˹saying˺, “Be grateful to Allah, for whoever is grateful, it is only for their own good. And whoever is ungrateful, then surely Allah is Self-Sufficient, Praiseworthy.” (31:12)",
+      "reference": "Qur’an 31:12",
+      "image": "luqman/images/01.jpg",
+      "view": "card",
+      "youtubeUrl": ""
+    },
+    {
+      "id": "c45875c417a64e9cbd402b0bf85f252e",
+      "kind": "entry",
+      "title": "Establish Tawhid",
+      "description": "Luqmân said to his son, while advising him, “O my dear son! Never associate ˹anything˺ with Allah ˹in worship˺, for associating ˹others with Him˺ is truly the worst of all wrongs.” (31:13)",
+      "reference": "Qur’an 31:13",
+      "image": "",
+      "view": "card",
+      "youtubeUrl": ""
+    },
+    {
+      "id": "cbe66289804b446fa831fe39172c42aa",
+      "kind": "entry",
+      "title": "Remember Accountibility",
+      "description": "O my dear son! ˹Even˺ if a deed were the weight of a mustard seed—be it ˹hidden˺ in a rock or in the heavens or the earth—Allah will bring it forth. Surely Allah is Most Subtle, All-Aware. (31:16)",
+      "reference": "Qur’an 31:16",
+      "image": "",
+      "view": "card",
+      "youtubeUrl": ""
+    },
+    {
+      "id": "bbad62511a3d470db8e5d5b708ffdb04",
+      "kind": "entry",
+      "title": "Fight the Good Fight",
+      "description": "O my dear son! Establish prayer, encourage what is good and forbid what is evil, and endure patiently whatever befalls you. Surely this is a resolve to aspire to. (31:17)",
+      "reference": "Qur’an 31:17",
+      "image": "",
+      "view": "card",
+      "youtubeUrl": ""
+    },
+    {
+      "id": "fc45ca73d3e74a95bae8afff3fc52e2e",
+      "kind": "entry",
+      "title": "Abandon Pride",
+      "description": "And do not turn your nose up to people, nor walk pridefully upon the earth. Surely Allah does not like whoever is arrogant, boastful. (31:18)",
+      "reference": "Qur’an 31:18",
+      "image": "",
+      "view": "card",
+      "youtubeUrl": ""
+    },
+    {
+      "id": "1631c3277c234d7b80193453f7779954",
+      "kind": "entry",
+      "title": "Practice Modesty",
+      "description": "Be moderate in your pace. And lower your voice, for the ugliest of all voices is certainly the braying of donkeys. (31:19)",
+      "reference": "Qur’an 31:19",
+      "image": "",
+      "view": "card",
+      "youtubeUrl": ""
+    },
+    {
+      "id": "b62932603df54306af7526668fd057e2",
+      "kind": "category",
+      "title": "other bits",
+      "description": "",
+      "image": "",
+      "children": []
+    }
+  ],
+  "slug": "luqman"
+}
