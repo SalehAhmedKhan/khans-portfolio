@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-28",
+      "enabled": true,
+      "title": "la la bu",
+      "description": "agu agu",
+      "show_image": false,
+      "show_linkedin": false,
+      "show_youtube": false,
+      "show_facebook": false
+    },
+    {
+      "date": "2026-12-27",
+      "enabled": true,
+      "title": "lagum pagum",
+      "description": "gha ghee",
+      "show_image": false,
+      "show_linkedin": false,
+      "show_youtube": false,
+      "show_facebook": false
+    }
+  ]
+}
