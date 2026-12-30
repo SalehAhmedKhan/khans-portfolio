@@ -1,0 +1,11 @@
+{
+  "id": "fb3085d1bc044a8e9a25110c6e73b361",
+  "citationRaw": "%T Development of an Internet of Things based Bangla Calendar Clock\n%A Saleh Ahmed Khan\n%A Sadat Tahmeed Azad\n%A Tiasa Mondal\n%A Abdullah Jubair Bin Iqbal\n%A Sajid Muhaimin Choudhury\n%J 2023 26th International Conference on Computer and Information Technology (ICCIT)\n%D 2023\n%R 10.1109/ICCIT60459.2023.10441436\n%U https://doi.org/10.1109/ICCIT60459.2023.10441436\n%X In this paper, a novel clock has been implemented in hardware, integrating time, weekday, and Bangla and English dates. Time synchronization is based on the concept of the Internet of Things (IoT), enabling automatic synchronization of time and dates with the standard time via the Internet at periodic intervals. We have used two LED matrices for display and a microcontroller as the main processing unit. A Wi-Fi module is used to achieve online synchronization, and a Real Time Clock module is used to run the clock in offline mode, which keeps track of time between online synchronizations and in cases where the internet may not be accessible.",
+  "summary": "",
+  "topicTags": {
+    "high": [],
+    "mid": [],
+    "low": [],
+    "project": ""
+  }
+}

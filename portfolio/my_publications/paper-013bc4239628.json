@@ -1,0 +1,11 @@
+{
+  "id": "a9db34925f0c4a3c8f66b16cd85c1d02",
+  "citationRaw": "%T Vertical β-Ga2O3 Schottky Barrier Diodes With Deep-Etch Field Termination Using Plasma-Free LPCVD-Based Ga-Assisted Etching\n%A Saleh Ahmed Khan\n%A Ahmed Ibreljic\n%A Anhar Bhuiyan\n%J IEEE Transactions on Electron Devices\n%D 2026\n%V 73\n%N 11\n%1 6494-6495\n%R 10.1109/TED.2026.3729175\n%U https://doi.org/10.1109/TED.2026.3729175\n%X A deep-etch field-termination strategy using a Ga-assisted plasma-free etching technique in a low-pressure chemical vapor deposition (LPCVD) system is demonstrated for β-Ga2O3 Schottky barrier diodes (SBDs). The thermally activated etching method provides a plasma-free route to form deep mesa terminations while maintaining excellent device integrity. The fabricated diodes exhibit ideal forward conduction with a turn-on voltage of 1.14 V, a Schottky barrier height (SBH) of 1.15 eV, an ideality factor of 1.20, and a specific ON-resistance of 3.72 mΩ·cm2, all closely matching the unetched planar devices. Capacitance–voltage analysis further confirms a uniform carrier concentration of 2 × 1016 cm−3 and an SBH of 1.23 eV, indicating stable electrical characteristics after deep mesa formation. Temperature-dependent electrical measurements from 25 ◦C to 250 ◦C show stable thermionic emission (TE) transport behavior, with a gradual rise in ON-resistance at higher temperatures due to phonon-limited mobility. Over this range, the SBH decreases from 1.16 to 1.12 eV, while the ideality factor increases from 1.21 to 1.33. The leakage current remains low across the entire temperature range, and the rectification ratio stays above 105 even at 250 ◦C. Under reverse bias, the diodes exhibit an increase in breakdown voltage from 287 to 500 V, confirming the effectiveness of geometric field redistribution achieved by the deep-etched mesa. TCAD simulations corroborate these observations, showing suppression of electric-field crowding near the anode edge. Together, these results establish Ga-assisted etching as a reliable and plasma-damage-free method for field termination in β-Ga2O3 devices.",
+  "summary": "",
+  "topicTags": {
+    "high": [],
+    "mid": [],
+    "low": [],
+    "project": ""
+  }
+}
