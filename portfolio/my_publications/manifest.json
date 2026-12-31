@@ -1,0 +1,103 @@
+{
+  "last_updated": "2026-12-30",
+  "h3": "Publications",
+  "intro": "A curated selection of papers, book chapters and conference contributions.",
+  "publication_types": [
+    "journal",
+    "conference presentations",
+    "book chapter",
+    "patents"
+  ],
+  "paper_jsons": [
+    {
+      "file": "paper-409bac042a50.json",
+      "type": "journal",
+      "published_date": "2026-12-21"
+    },
+    {
+      "file": "paper-db2a245048db.json",
+      "type": "journal",
+      "published_date": "2026-12-07"
+    },
+    {
+      "file": "paper-2c63d3755445.json",
+      "type": "patents",
+      "published_date": "2026-11-19"
+    },
+    {
+      "file": "paper-4df0a39996ec.json",
+      "type": "journal",
+      "published_date": "2026-10-21"
+    },
+    {
+      "file": "paper-013bc4239628.json",
+      "type": "journal",
+      "published_date": "2026-09-07"
+    },
+    {
+      "file": "paper-9d4b86c2b483.json",
+      "type": "journal",
+      "published_date": "2026-09-01"
+    },
+    {
+      "file": "paper-7854c2ba4cf5.json",
+      "type": "journal",
+      "published_date": "2026-08-25"
+    },
+    {
+      "file": "paper-89b38e85ec53.json",
+      "type": "journal",
+      "published_date": "2026-06-02"
+    },
+    {
+      "file": "paper-361cbad401db.json",
+      "type": "journal",
+      "published_date": "2026-06-01"
+    },
+    {
+      "file": "paper-487c0d4d12ea.json",
+      "type": "journal",
+      "published_date": "2026-06-01"
+    },
+    {
+      "file": "paper-5402dd330fed.json",
+      "type": "journal",
+      "published_date": "2025-12-15"
+    },
+    {
+      "file": "paper-9ce25760f786.json",
+      "type": "journal",
+      "published_date": "2025-09-08"
+    },
+    {
+      "file": "paper-df2c79588678.json",
+      "type": "journal",
+      "published_date": "2025-09-01"
+    },
+    {
+      "file": "paper-8321104c76ec.json",
+      "type": "journal",
+      "published_date": "2025-05-12"
+    },
+    {
+      "file": "paper-dceb0875787c.json",
+      "type": "journal",
+      "published_date": "2025-01-06"
+    },
+    {
+      "file": "paper-57eb63fa9146.json",
+      "type": "journal",
+      "published_date": "2024-12-14"
+    },
+    {
+      "file": "paper-f0d83765abad.json",
+      "type": "conference presentations",
+      "published_date": "2023-12-21"
+    },
+    {
+      "file": "paper-c13a9fc5e2e6.json",
+      "type": "conference presentations",
+      "published_date": "2023-12-13"
+    }
+  ]
+}

@@ -1176,7 +1176,7 @@ html.news-modal-open,html.news-modal-open body{overflow:hidden}
             const publishedDate = htmlWithBreaks(formatPublishedDate(getManifestDate(paper)));
             const doiUrlRaw = citation.url || (citation.doi ? `https://doi.org/${citation.doi}` : "");
             const doiUrl = escapeHTML(doiUrlRaw.trim());
-            const doiLabel = "Link/DOI";
+            const doiLabel = citation.doi ? `DOI: ${htmlWithBreaks(citation.doi)}` : "Link";
             const tagsHTML = getTopicTags(paper)
                 .map(tag => `<span class="pub-tag ${escapeHTML(tag.className)}">${htmlWithBreaks(tag.label)}</span>`)
                 .join("");
