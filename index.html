@@ -295,16 +295,44 @@
             font-variant-numeric: tabular-nums;
         }
         .pub-section-toggle{
-            flex: 0 0 1rem;
-            text-align: center;
+            display: inline-flex;
+            align-items: center;
+            justify-content: flex-end;
+            flex: 0 0 auto;
+            gap: 0.45rem;
+            min-width: 5rem;
             color: #93c5fd;
+            font-size: 0.85rem;
+            font-weight: 600;
+            white-space: nowrap;
         }
-        .pub-section-toggle::before{ content: "+"; }
+        .pub-toggle-collapse{ display: none; }
+        .pub-section-toggle::after{
+            content: "";
+            display: block;
+            width: 0.45rem;
+            height: 0.45rem;
+            border-right: 2px solid currentColor;
+            border-bottom: 2px solid currentColor;
+            transform: translateY(-0.1rem) rotate(45deg);
+            flex: 0 0 auto;
+            margin-right: 0.12rem;
+        }
         .pub-section[open] > .pub-section-title{
             border-bottom: 1px solid rgba(96,165,250,0.27);
             border-radius: 7px 7px 0 0;
         }
-        .pub-section[open] .pub-section-toggle::before{ content: "−"; }
+        .pub-section[open] .pub-toggle-expand{ display: none; }
+        .pub-section[open] .pub-toggle-collapse{ display: inline; }
+        .pub-section[open] .pub-section-toggle::after{
+            transform: translateY(0.1rem) rotate(225deg);
+        }
+        @media (max-width: 480px){
+            .pub-section-title{ flex-wrap: wrap; gap: 0.35rem 0.55rem; }
+            .pub-section-title-text{ flex-basis: 100%; }
+            .pub-section-count{ margin-left: 0; }
+            .pub-section-toggle{ margin-left: auto; }
+        }
         .pub-section-body{ padding: 0.8rem 0.75rem 0.35rem; }
         .pub-section-body > .pub-divider:last-child{ display: none; }
         .pub-entry{
@@ -1221,7 +1249,7 @@ html.news-modal-open,html.news-modal-open body{overflow:hidden}
                         <summary class="pub-section-title">
                             <span class="pub-section-title-text">${htmlWithBreaks(normalizeTypeLabel(type))}</span>
                             <span class="pub-section-count">${entries.length} ${entries.length === 1 ? "entry" : "entries"}</span>
-                            <span class="pub-section-toggle" aria-hidden="true"></span>
+                            <span class="pub-section-toggle" aria-hidden="true"><span class="pub-toggle-expand">Expand</span><span class="pub-toggle-collapse">Collapse</span></span>
                         </summary>
                         <div class="pub-section-body">${entriesHTML}</div>
                     </details>
